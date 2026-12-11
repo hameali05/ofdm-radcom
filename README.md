@@ -120,3 +120,9 @@ deceptive jamming with partial waveform knowledge, learning-based spoofing detec
 ## License
 
 MIT
+## My experiment: 16 antennas instead of 8
+
+![Detection with 16 antennas](results/fig2_detection_16_antennas.png)
+
+With 8 antennas, a jammer only 6° from the target was hard to cancel: null steering also removed part of the target, and the detection probability dropped to about 0.7.
+With 16 antennas, the array separates angles more finely, so the null removes the jammer without hurting the target, and the target is detected every time, up to +40 dB JNR.
